@@ -1,0 +1,10 @@
+{
+  "name": "aws-task-manager-demo",
+  "version": "1.0.0",
+  "description": "Simple app for AWS Elastic Beanstalk deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fefce8;
+    text-align: center;
+}
+
+main {
+    width: 520px;
+    max-width: 90%;
+    margin: 70px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #eab308;
+}
+
+button {
+    background: #ca8a04;
+    color: white;
+    border: 0;
+    padding: 10px 16px;
+    border-radius: 5px;
+}

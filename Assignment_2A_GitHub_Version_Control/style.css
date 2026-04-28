@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+}
+
+.box {
+    width: 500px;
+    max-width: 90%;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}

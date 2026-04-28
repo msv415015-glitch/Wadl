@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Mobile Website</title>
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="page" id="home" data-role="page">
+        <header data-role="header">
+            <h1>Task Manager Mobile</h1>
+            <p>Atharv Sonmale</p>
+        </header>
+        <nav data-role="navbar">
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('tasks')">Tasks</button>
+            <button onclick="showPage('contact')">Contact</button>
+        </nav>
+        <main>
+            <h2>Welcome</h2>
+            <p>This is a simple mobile-first website similar to jQuery Mobile page navigation.</p>
+        </main>
+    </section>
+
+    <section class="page hide" id="tasks" data-role="page">
+        <header data-role="header"><h1>Tasks</h1></header>
+        <nav data-role="navbar">
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('tasks')">Tasks</button>
+            <button onclick="showPage('contact')">Contact</button>
+        </nav>
+        <main>
+            <ul>
+                <li>Design dashboard</li>
+                <li>Create registration form</li>
+                <li>Make CRUD API</li>
+            </ul>
+        </main>
+    </section>
+
+    <section class="page hide" id="contact" data-role="page">
+        <header data-role="header"><h1>Contact</h1></header>
+        <nav data-role="navbar">
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('tasks')">Tasks</button>
+            <button onclick="showPage('contact')">Contact</button>
+        </nav>
+        <main>
+            <label>Name</label>
+            <input type="text" placeholder="Enter name">
+            <label>Message</label>
+            <textarea placeholder="Enter message"></textarea>
+            <button onclick="alert('Message submitted')">Submit</button>
+        </main>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
